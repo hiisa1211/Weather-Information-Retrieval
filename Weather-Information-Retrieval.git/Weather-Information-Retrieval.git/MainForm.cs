@@ -6,7 +6,5 @@ using System.Threading.Tasks;
 
 namespace Weather_Information_Retrieval.git
 {
-    internal class MainForm
-    {
-    }
+    
 }

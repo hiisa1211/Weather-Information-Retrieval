@@ -6,7 +6,22 @@ using System.Threading.Tasks;
 
 namespace Weather_Information_Retrieval.git
 {
-    internal class WeatherIconHelper
+    using System.Drawing;
+    using System.Net;
+
+    public static class WeatherIconHelper
     {
+        public static Image GetWeatherIcon(string iconCode)
+        {
+            string url = $"https://openweathermap.org/img/wn/{iconCode}@2x.png";
+            using (WebClient client = new WebClient())
+            {
+                byte[] data = client.DownloadData(url);
+                using (var ms = new System.IO.MemoryStream(data))
+                {
+                    return Image.FromStream(ms);
+                }
+            }
+        }
     }
 }

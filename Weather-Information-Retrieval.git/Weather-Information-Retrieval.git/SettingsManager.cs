@@ -6,7 +6,8 @@ using System.Threading.Tasks;
 
 namespace Weather_Information_Retrieval.git
 {
-    internal class SettingsManager
+    public static string GetApiKey()
     {
+        return ConfigurationManager.AppSettings["OpenWeatherMapApiKey"];
     }
 }
