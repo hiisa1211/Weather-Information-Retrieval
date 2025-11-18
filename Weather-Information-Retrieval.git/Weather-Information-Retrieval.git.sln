@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Weather-Information-Retrieval.git", "Weather-Information-Retrieval.git\Weather-Information-Retrieval.git.csproj", "{BD3A86FD-7BD5-4639-911B-0108A3F86DBF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD3A86FD-7BD5-4639-911B-0108A3F86DBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD3A86FD-7BD5-4639-911B-0108A3F86DBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD3A86FD-7BD5-4639-911B-0108A3F86DBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD3A86FD-7BD5-4639-911B-0108A3F86DBF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14A2C2AB-B7A4-4B0F-AED3-5C132809DA05}
+	EndGlobalSection
+EndGlobal
